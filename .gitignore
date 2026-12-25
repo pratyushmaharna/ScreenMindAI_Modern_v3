@@ -1,0 +1,6 @@
+/build/
+/dist/
+/dist-branded/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
